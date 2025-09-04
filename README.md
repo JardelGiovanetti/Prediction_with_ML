@@ -1,2 +1,2 @@
 # Prediction_with_ML
-Workspace destinat to repository of codes by project of Final Paper
+Workspace designated as the repository of source code for the Final Paper project.
